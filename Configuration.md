@@ -187,7 +187,7 @@ public class PoolConfig implements ConfigProvider {
 }
 ```
 # Record transform configuration
-```
+```java
 public class TransformConfig implements ConfigProvider {
     public static final ConfigField<Boolean> EVENT_STORE_ENABLE = BooleanConfigField.builder()
             .key("transform.event_store.enable")
